@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Spend wise</title>
+  <meta name="description" content="Privacy Policy for Spend wise (com.spendwise.project), an on-device personal expense and monthly budget tracker for Android." />
+  <style>
+    :root {
+      --bg: #f4fbf8;
+      --surface: #ffffff;
+      --surface-alt: #e9efec;
+      --primary: #006a60;
+      --primary-container: #d8f5ee;
+      --on-primary-container: #00201c;
+      --ink: #171d1c;
+      --muted: #4f5956;
+      --border: #d5dbd9;
+      --accent: #ffb95a;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1513;
+        --surface: #171d1c;
+        --surface-alt: #1f2725;
+        --primary: #53dbc9;
+        --primary-container: #005048;
+        --on-primary-container: #74f8e5;
+        --ink: #dde4e1;
+        --muted: #bec9c5;
+        --border: #303635;
+        --accent: #ffb95a;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    header {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-radius: 24px;
+      padding: 2rem 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .brand-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: #006a60;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-badge svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0.35rem 0 0;
+      font-size: 0.92rem;
+      opacity: 0.85;
+    }
+
+    .summary {
+      margin: 1rem 0 0;
+      font-size: 1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1.35rem 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      margin: 0 0 0.6rem;
+      font-size: 1.15rem;
+      color: var(--primary);
+    }
+
+    p {
+      margin: 0 0 0.75rem;
+      color: var(--muted);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0.4rem 0 0.75rem;
+      padding-left: 1.25rem;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 0.35rem;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface-alt);
+      padding: 0.12rem 0.4rem;
+      border-radius: 6px;
+      color: var(--ink);
+    }
+
+    footer {
+      margin-top: 2rem;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand-row">
+        <span class="brand-badge" aria-hidden="true">
+          <svg viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#FFB95A" d="M54,22a11,11 0,1 1,0 22a11,11 0,1 1,0 -22z"/>
+            <path fill="#FFFFFF" d="M26,42h56a7,7 0,0 1,7 7v26a7,7 0,0 1,-7 7H26a7,7 0,0 1,-7 -7V49a7,7 0,0 1,7 -7z"/>
+            <path fill="#006A60" d="M68,57h21v10H68a5,5 0,0 1,0 -10z"/>
+          </svg>
+        </span>
+        <div>
+          <h1>Privacy Policy — Spend wise</h1>
+          <p class="meta">Package ID: <code>com.spendwise.project</code> &middot; Effective Date: December 2, 2026</p>
+        </div>
+      </div>
+      <p class="summary">
+        <strong>Your data stays on your device.</strong> Spend wise works completely offline with zero accounts,
+        zero ads, zero analytics, and no internet permission.
+      </p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>1. Overview</h2>
+        <p>
+          Spend wise is an on-device personal expense and budget tracker for Android. We respect your financial privacy:
+          the app does not collect, upload, sell, rent, or share your personal or financial information with us or any third party.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Information Stored Locally on Your Device</h2>
+        <p>All data you enter in Spend wise is stored strictly inside private application storage on your device:</p>
+        <ul>
+          <li>
+            <strong>App Preferences (<code>SharedPreferences</code>):</strong> Your selected display currency, overall monthly
+            budget, month-specific budget overrides, theme mode (System / Light / Dark), dynamic wallpaper colour
+            setting, and alert toggles.
+          </li>
+          <li>
+            <strong>Expenses &amp; Category Budgets (<code>expenses.json</code>):</strong> Expense entries (amount, category,
+            date, merchant, note, payment method) and category budget limits you create are saved locally in your
+            device's private app directory.
+          </li>
+        </ul>
+        <p>None of this information leaves your device or is accessible to external servers.</p>
+      </section>
+
+      <section class="card">
+        <h2>3. Permissions, Tracking &amp; Third-Party SDKs</h2>
+        <p>
+          Spend wise does <strong>not</strong> request the Android <code>INTERNET</code> permission and does not transmit
+          any data over a network. The application contains no third-party advertising networks, analytics libraries,
+          crash-reporting trackers, or social media SDKs.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Device Backups</h2>
+        <p>
+          Android Auto Backup (<code>android:allowBackup="true"</code>) is enabled in the app manifest. If you have
+          device backup turned on in your Android system settings, Android may back up your local app data to your
+          personal backup account according to your device provider's terms and privacy policy.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Your Controls &amp; Data Deletion</h2>
+        <p>You stay in full control of your data at all times:</p>
+        <ul>
+          <li>Edit or remove your monthly budget, category budgets, or currency anytime inside the app.</li>
+          <li>Delete individual transactions from the Transactions tab using swipe-to-delete.</li>
+          <li>
+            Permanently erase all locally stored data by clearing the app's storage in Android
+            <strong>Settings &rarr; Apps &rarr; Spend wise &rarr; Storage</strong> or by uninstalling the app.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Children's Privacy</h2>
+        <p>
+          Because Spend wise operates offline and does not collect or transmit personal data, we do not knowingly
+          collect personal information from children under 13 or from users of any age.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>
+          If a future update introduces optional features that affect data handling (such as cloud sync, data export,
+          or system notifications), this Privacy Policy and the in-app Privacy Policy screen will be updated before
+          those features are enabled.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. Contact</h2>
+        <p>
+          If you have any questions about this Privacy Policy or Spend wise, please contact the developer via the
+          support email address listed on the Spend wise Google Play Store page.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Spend wise (<code>com.spendwise.project</code>). All data stays on your device.
+    </footer>
+  </div>
+</body>
+</html>
